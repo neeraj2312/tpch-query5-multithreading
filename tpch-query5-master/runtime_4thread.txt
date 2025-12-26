@@ -1,0 +1,7 @@
+Nation Name	Revenue
+===========================
+INDONESIA	118602.45
+VIETNAM	95742.18
+CHINA	79065.44
+INDIA	42030.50
+JAPAN	24447.24

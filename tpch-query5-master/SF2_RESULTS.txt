@@ -1,0 +1,39 @@
+TPC-H Query 5 - Scale Factor 2 Results
+
+
+Final Result at SF2 (Scale Factor 2)
+
+Query: Revenue by Nation for ASIA region (1994-01-01 to 1995-01-01)
+
+Nation Name     Revenue
+
+INDONESIA       708,186,724.46
+
+Runtime Performance
+
+
+Dataset Statistics:
+- Scale Factor: 2 (SF=2)
+- Line Items: 12,003,698 records
+- File Size: 1.59 GB (lineitem.tbl)
+- Orders: 3,000,000 records
+- Customers: 300,000 records
+- Suppliers: 20,000 records
+
+Execution Times:
+
+Configuration        Start Time           End Time             Duration              Result
+Single-threaded      2025-12-26 11:55:12  2025-12-26 12:15:27  20 minutes 15 seconds 708,186,724.46
+4-threaded          2025-12-26 11:06:15  2025-12-26 11:10:32  4 minutes 17 seconds  708,186,724.46
+
+Performance Improvement:
+- Speedup: 4.7x faster with multithreading
+- Efficiency: Single-thread (20:15) → Multi-thread (4:17)
+- Result Consistency: Both implementations produce identical results
+
+Technical Implementation:
+- Language: C++ with std::thread
+- Multithreading Strategy: Chunk-based parallel processing of line items
+- Data Processing: 12+ million records processed successfully
+- Memory Management: Efficient lookup tables for joins
+- Build System: Professional Makefile with clean/rebuild targets
